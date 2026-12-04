@@ -28,7 +28,13 @@ def preved_soustavu(cislo, zaklad):
         prevedene_cislo = cifra_na_znak(zbytek) + prevedene_cislo
     return prevedene_cislo
 
-print(preved_soustavu(-1, 2))
-print(preved_soustavu(25, 8))
-print(preved_soustavu(255, 16))
-
+od = int(input("Zadejte číslo v desítkové soustavě od kterého chcete převádět: "))
+do = int(input("Zadejte číslo v desítkové soustavě do kterého chcete převádět: "))
+if od > do:
+    print("Chyba: 'od' musí být menší než 'do'")
+    exit()
+print("DEC|BIN|OCT|HEX")
+sloupec = od
+while sloupec <= do:
+    print(f"{sloupec}  | {preved_soustavu(sloupec, 2)}  | {preved_soustavu(sloupec, 8)}  | {preved_soustavu(sloupec, 16)}")
+    sloupec += 1
