@@ -33,8 +33,8 @@ do = int(input("Zadejte číslo v desítkové soustavě do kterého chcete přev
 if od > do:
     print("Chyba: 'od' musí být menší než 'do'")
     exit()
-print("DEC|BIN|OCT|HEX")
+print(f"DEC\t|\tBIN\t|\tOCT\t|\tHEX")
 sloupec = od
 while sloupec <= do:
-    print(f"{sloupec}  | {preved_soustavu(sloupec, 2)}  | {preved_soustavu(sloupec, 8)}  | {preved_soustavu(sloupec, 16)}")
+    print(f"{sloupec}\t|\t{preved_soustavu(sloupec, 2)}\t|\t{preved_soustavu(sloupec, 8)}\t|\t{preved_soustavu(sloupec, 16)}")
     sloupec += 1
