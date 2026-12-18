@@ -19,6 +19,25 @@ while pokracovat == "ano":
         while pocitadlo < vyska:
             print("*" * syrka)
             pocitadlo += 1
+    elif obrazec == "cn":
+        vyska = int(input("Zadej délku strany čtverce: "))
+        pocitadlo = 0
+        while pocitadlo < vyska:
+            if pocitadlo == 0 or pocitadlo == vyska - 1:
+                print("*" * vyska)
+            else:
+                print("*" + " " * (vyska - 2) + "*")
+            pocitadlo += 1
+    elif obrazec == "on":
+        syrka = int(input("Zadej šířku obdélníku: "))
+        vyska = int(input("Zadej výšku obdélníku: "))
+        pocitadlo = 0
+        while pocitadlo < vyska:
+            if pocitadlo == 0 or pocitadlo == vyska - 1:
+                print("*" * syrka)
+            else:
+                print("*" + " " * (syrka - 2) + "*")
+            pocitadlo += 1
     elif obrazec == "tpl":
         vyska = int(input("Zadej základnu trojúhelníku: "))
         pocitadlo = 1
