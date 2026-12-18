@@ -3,7 +3,6 @@ pokracovat = "ano"
 vyska = 0
 syrka = 0
 obrazec = ""
-
 while pokracovat == "ano":
     obrazec = input("Zadej tvar, který chceš nakreslit: ")
     if obrazec == "c":
@@ -71,7 +70,6 @@ while pokracovat == "ano":
             pocitadlo += 2
     else:
         print("Neplatný tvar. Zkus to znovu.")
-
     pokracovat = input("Chceš nakreslit další tvar? ")
     while pokracovat != "ano" and pokracovat != "ne":
         pokracovat = input("Neplatná volba. Zadej 'ano' nebo 'ne': ")
