@@ -15,10 +15,11 @@ def cesarovsifra(text, posun):
             vsledek += ABECEDA[novy_index]
         else:
             vsledek += pismeno
+        i += 1
     return vsledek
 
 
 veta = input("Zadejte text: ")
 posunuti = int(input("Zadejte posun: "))
 zasifrovany_text = cesarovsifra(veta, posunuti)
-print("Zasifrovany text:", zasifrovany_text)
+print("Zasifrovany text: ",zasifrovany_text)
